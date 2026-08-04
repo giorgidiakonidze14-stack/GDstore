@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="ka">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>GD STORE</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<nav>
+
+<h2>GD STORE</h2>
+
+<ul>
+
+<li><a href="#home">მთავარი</a></li>
+
+<li><a href="#shirts">მაისურები</a></li>
+
+<li><a href="#shorts">შორტები</a></li>
+
+</ul>
+
+<div class="nav-right">
+
+<input 
+id="search"
+type="text"
+placeholder="🔍 პროდუქტის ძებნა">
+
+.<button id="cartBtn">
+
+🛒 <span id="cartCount">0</span>
+
+</button>
+
+<div id="cartBox" class="cart-box">
+
+<h2>თქვენი კალათა</h2>
+
+<div id="cartItems"></div>
+
+<h3>
+
+ჯამი:
+<span id="cartTotal">0</span> ₾
+
+</h3>
+
+<button id="closeCart">
+
+დახურვა
+
+</button>
+
+</div>
+
+</div>
+
+</nav>
+
+<section class="hero" id="home">
+
+<h1>GD</h1>
+
+<h3>STREETWEAR COLLECTION</h3>
+
+<p>
+DENIM • PLAY • PREMIUM STYLE
+</p>
+
+<button>
+
+VIEW COLLECTION
+
+</button>
+
+</section>
+
+<section class="features">
+
+<div class="feature">
+
+<h2>🚚</h2>
+
+<h3>მიწოდება</h3>
+
+<p>
+მთელი საქართველოს მასშტაბით
+</p>
+
+</div>
+
+<div class="feature">
+
+<h2>🔥</h2>
+
+<h3>NEW DROP</h3>
+
+<p>
+ახალი streetwear კოლექციები
+</p>
+
+</div>
+
+<div class="feature">
+
+<h2>⭐</h2>
+
+<h3>Premium Style</h3>
+
+<p>
+თანამედროვე დიზაინი
+</p>
+
+</div>
+
+<div class="feature">
+
+<h2>💬</h2>
+
+<h3>მარტივი შეკვეთა</h3>
+
+<p>
+შეუკვეთე მარტივად
+</p>
+
+</div>
+
+</section> <section class="products" id="shirts">
+
+<h2>PLAY COLLECTION</h2>
+
+<div class="cards">
+
+<div class="card">
+
+<img src="images/play-new.jpg" alt="PLAY NEW T-Shirt">
+
+<h3>PLAY NEW</h3>
+
+<p>40 ₾</p>
+
+<select class="size-select">
+
+<option>ზომა</option>
+<option>S</option>
+<option>M</option>
+<option>L</option>
+<option>XL</option>
+
+</select>
+
+<select class="color-select">
+
+<option>ფერი</option>
+<option>შავი</option>
+<option>თეთრი</option>
+<option>ნაცრისფერი</option>
+
+</select>
+
+<button class="buy-btn" data-name="PLAY T-Shirt Black" data-price="40">
+
+შეძენა
+
+</button>
+
+</div>
+
+<div class="card">
+
+<img src="images/SYNA-WORLD.jpg" alt="SYNA WORLD T-Shirt">
+
+<h3>SYNA WORLD</h3>
+
+<p>40 ₾</p>
+
+<select class="size-select">
+
+<option>ზომა</option>
+<option>S</option>
+<option>M</option>
+<option>L</option>
+<option>XL</option>
+
+</select>
+
+<select class="color-select">
+
+<option>ფერი</option>
+<option>შავი</option>
+<option>თეთრი</option>
+<option>ნაცრისფერი</option>
+
+</select>
+
+<button class="buy-btn" data-name="PLAY T-Shirt White" data-price="40">
+
+შეძენა
+
+</button>
+
+</div>
+
+<div class="card">
+
+<img src="images/PLAY-tshirt.jpg" alt="PLAY T-Shirt">
+
+<h3>PLAY T-Shirt </h3>
+
+<p>40 ₾</p>
+
+<select class="size-select">
+
+<option>ზომა</option>
+<option>S</option>
+<option>M</option>
+<option>L</option>
+<option>XL</option>
+
+</select>
+
+<select class="color-select">
+
+<option>ფერი</option>
+<option>შავი</option>
+<option>თეთრი</option>
+<option>ნაცრისფერი</option>
+
+</select>
+
+<button class="buy-btn" data-name="PLAY T-Shirt Grey" data-price="40">
+
+შეძენა
+
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="products" id="shorts">
+
+<h2>DENIM TEARS SHORTS</h2>
+
+<div class="cards">
+
+<div class="card">
+
+<img src="images/denim-black.png" alt="Denim Tears Shorts">
+
+<h3>Denim Shorts Black</h3>
+
+<p>40 ₾</p>
+
+<select class="size-select">
+
+<option>ზომა</option>
+<option>S</option>
+<option>M</option>
+<option>L</option>
+<option>XL</option>
+
+</select>
+
+<select class="color-select">
+
+<option>ფერი</option>
+<option>შავი</option>
+<option>ლურჯი</option>
+<option>თეთრი</option>
+
+</select>
+
+<button class="buy-btn" data-name="Denim Shorts Black" data-price="40">
+
+შეძენა
+
+</button>
+
+</div>
+
+<div class="card">
+
+<img src="images/SYN-shorts.jpg" alt="SYNA WORLD Shorts">
+
+<h3>SYNA WORLD </h3>
+
+<p>40 ₾</p>
+
+<select class="size-select">
+
+<option>ზომა</option>
+<option>S</option>
+<option>M</option>
+<option>L</option>
+<option>XL</option>
+
+</select>
+
+<select class="color-select">
+
+<option>ფერი</option>
+<option>ლურჯი</option>
+<option>შავი</option>
+<option>თეთრი</option>
+
+</select>
+
+<button class="buy-btn" data-name="Denim Shorts Blue" data-price="40">
+
+შეძენა
+
+</button>
+
+</div>
+
+</div>
+
+</section>
+<section class="products" id="burberry">
+
+<h2>BURBERRY COLLECTION</h2>
+
+<div class="cards">
+
+
+<div class="card">
+
+<img src="images/burberry-shorts.jpg" alt="Burberry Shorts">
+
+
+<h3>Burberry shorts</h3>
+
+<p>40 ₾</p>
+
+<select class="size-select">
+<option>ზომა</option>
+<option>S</option>
+<option>M</option>
+<option>L</option>
+<option>XL</option>
+</select>
+
+<select class="color-select">
+<option>ფერი</option>
+<option>შავი</option>
+<option>თეთრი</option>
+</select>
+
+<button class="buy-btn" data-name="Burberry Check T-Shirt Black" data-price="40">
+შეძენა
+</button>
+
+</div>
+
+
+
+<div class="card">
+
+<img src="images/burberry-tshirts.jpg" alt="Burberry T-Shirt">
+
+<h3>Burberry T-Shirt</h3>
+
+<p>40 ₾</p>
+
+<select class="size-select">
+<option>ზომა</option>
+<option>S</option>
+<option>M</option>
+<option>L</option>
+<option>XL</option>
+</select>
+
+<select class="color-select">
+<option>ფერი</option>
+<option>თეთრი</option>
+<option>შავი</option>
+</select>
+
+<button class="buy-btn" data-name="Burberry Check T-Shirt White" data-price="40">
+შეძენა
+</button>
+
+</div>
+
+
+
+<div class="card">
+
+<img src="images/burberry-shoes.jpg" alt="Burberry Shoes">
+
+<h3>Burberry shoes</h3>
+
+<p>90 ₾</p>
+
+<select class="size-select">
+<option>ზომა</option>
+<option>38</option>
+<option>39</option>
+<option>40</option>
+<option>41</option>
+</select>
+
+<select class="color-select">
+<option>ფერი</option>
+<option>ყავისფერი</option>
+<option>შავი</option>
+</select>
+
+<button class="buy-btn" data-name="Burberry Check Hoodie" data-price="40">
+შეძენა
+</button>
+
+</div>
+
+
+</div>
+
+</section>
+<div id="orderBox" class="popup">
+
+<div class="popup-content">
+
+<h2>შეკვეთა</h2>
+
+<input 
+id="customerName"
+type="text"
+placeholder="თქვენი სახელი">
+
+<input 
+id="customerPhone"
+type="text"
+placeholder="ტელეფონის ნომერი">
+
+<select id="customerSize">
+
+<option>აირჩიე ზომა</option>
+<option>S</option>
+<option>M</option>
+<option>L</option>
+<option>XL</option>
+
+</select>
+
+<select id="customerColor">
+
+<option>აირჩიე ფერი</option>
+<option>შავი</option>
+<option>თეთრი</option>
+<option>ლურჯი</option>
+
+</select>
+
+<select id="customerCity">
+
+<option>აირჩიე ქალაქი</option>
+<option>თბილისი</option>
+<option>გორი</option>
+<option>ბათუმი</option>
+<option>ქუთაისი</option>
+<option>რუსთავი</option>
+
+</select>
+
+<select id="customerBranch">
+
+<option>აირჩიე ფილიალი</option>
+<option>Inex</option>
+<option>Onex</option>
+
+</select>
+
+<textarea 
+id="customerInfo"
+placeholder="დამატებითი ინფორმაცია"
+rows="4"></textarea>
+
+<button id="sendOrder">
+
+შეკვეთის გაგზავნა
+
+</button>
+
+<button id="close">
+
+დახურვა
+
+</button>
+
+</div>
+
+</div>
+
+<section class="info-section">
+
+<div class="info-card">
+
+<h2>🚚</h2>
+
+<p>
+მიწოდება მთელი საქართველოს მასშტაბით
+</p>
+
+</div>
+
+<div class="info-card">
+
+<h2>💳</h2>
+
+<p>
+დეტალებს დაგიკავშირდებით შეკვეთის შემდეგ
+</p>
+
+</div>
+
+<div class="info-card">
+
+<h2>⭐</h2>
+
+<p>
+Premium streetwear collection
+</p>
+
+</div>
+
+</section>
+
+<section class="contact-section">
+
+<h2>კონტაქტი</h2>
+
+<p>📞 ტელეფონი: 579141085</p>
+
+<a class="instagram-btn" href="https://instagram.com/alwa.ys1shop">
+
+📸 Instagram 
+
+</a>
+
+<p>📍 საქართველო</p>
+
+</section>
+
+<footer>
+
+<p>
+
+© 2026 GD STORE | All Rights Reserved
+
+</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
